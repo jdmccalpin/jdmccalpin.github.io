@@ -1,0 +1,16 @@
+# Jekyll build & cache directories
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler & Ruby local artifacts
+.bundle/
+vendor/
+
+# macOS Finder & editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*~
