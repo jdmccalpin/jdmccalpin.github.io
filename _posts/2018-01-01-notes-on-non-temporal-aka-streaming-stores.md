@@ -5,12 +5,13 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Cache Coherence Implementations"
   - "Cache Coherence Protocols"
   - "Computer Architecture"
   - "Computer Hardware"
   - "Reference"
-tags:
   - "cache"
   - "DRAM"
 original_url: "https://sites.utexas.edu/jdm4372/2018/01/01/notes-on-non-temporal-aka-streaming-stores/"

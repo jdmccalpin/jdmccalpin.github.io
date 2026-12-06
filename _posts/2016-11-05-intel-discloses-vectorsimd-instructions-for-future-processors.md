@@ -5,11 +5,12 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Algorithms"
   - "Computer Architecture"
   - "Computer Hardware"
   - "Performance"
-tags:
   - "arithmetic"
   - "high performance computing"
   - "microprocessors"

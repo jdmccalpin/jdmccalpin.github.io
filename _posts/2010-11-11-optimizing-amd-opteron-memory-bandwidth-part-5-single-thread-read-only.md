@@ -5,19 +5,19 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "memory bandwidth"
 original_url: "https://sites.utexas.edu/jdm4372/2010/11/11/optimizing-amd-opteron-memory-bandwidth-part-5-single-thread-read-only/"
 ---
 
 # Optimizing AMD Opteron Memory Bandwidth, Part 5: Single Thread, Read Only Results Comparison Across Systems
 
-In [Part1](./2010-11-03_optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md),
-[Part2](./2010-11-08_optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md),
-[Part3](./2010-11-09_optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only.md), and
-[Part4](./2010-11-09_optimizing-amd-opteron-memory-bandwidth-part-4-single-thread-read-only.md), I reviewed performance
-issues for a single-thread program executing a long vector sum-reduction -- a single-array read-only computational
+In [Part1]({{ site.baseurl }}{% link _posts/2010-11-03-optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md %}),
+ [Part2]({{ site.baseurl }}{% link _posts/2010-11-08-optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md %}),
+ [Part3]({{ site.baseurl }}{% link _posts/2010-11-09-optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only.md %}), and
+ [Part4]({{ site.baseurl }}{% link _posts/2010-11-09-optimizing-amd-opteron-memory-bandwidth-part-4-single-thread-read-only.md %}), I reviewed performance issues for a single-thread program executing a long vector sum-reduction -- a single-array read-only computational
 kernel -- on a 2-socket system with a pair of AMD Family10h Opteron Revision C2 ("Shanghai") quad-core processors. In
 today's post, I will present the results for the same set of 15 implementations run on four additional systems.
 

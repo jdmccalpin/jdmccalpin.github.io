@@ -5,8 +5,9 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "accelerated computing"
   - "coprocessor"
   - "high performance computing"

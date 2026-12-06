@@ -5,12 +5,13 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Cache Coherence Implementations"
   - "Cache Coherence Protocols"
   - "Computer Architecture"
   - "Linux"
   - "Performance Counters"
-tags:
   - "cache"
   - "Virtual Memory"
 original_url: "https://sites.utexas.edu/jdm4372/2019/01/07/sc18-paper-hpl-and-dgemm-performance-variability-on-intel-xeon-platinum-8160-processors/"

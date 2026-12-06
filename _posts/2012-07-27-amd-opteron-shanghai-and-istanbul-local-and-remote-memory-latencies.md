@@ -5,8 +5,9 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "memory latency"
   - "Opteron"
 original_url: "https://sites.utexas.edu/jdm4372/2012/07/27/amd-opteron-shanghai-and-istanbul-local-and-remote-memory-latencies/"
@@ -14,7 +15,7 @@ original_url: "https://sites.utexas.edu/jdm4372/2012/07/27/amd-opteron-shanghai-
 
 # AMD Opteron "Shanghai" and "Istanbul" Local and Remote Memory Latencies
 
-In an earlier [post](./2012-07-26_amd-opteron-remote-memory-latency-table.md), I documented the local and remote memory
+In an earlier [post]({{ site.baseurl}} {% link _posts/2012-07-26-tacc-ranger-node-local-and-remote-memory-latency-tables.md %}), I documented the local and remote memory
 latencies for the SunBlade X6420 compute nodes in the TACC Ranger supercomputer, using AMD Opteron "Barcelona" (model
 8356) processors running at 2.3 GHz.
 

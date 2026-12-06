@@ -5,8 +5,9 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "DRAM"
   - "memory bandwidth"
 original_url: "https://sites.utexas.edu/jdm4372/2010/11/09/optimizing-amd-opteron-memory-bandwidth-part-4-single-thread-read-only/"
@@ -14,9 +15,9 @@ original_url: "https://sites.utexas.edu/jdm4372/2010/11/09/optimizing-amd-optero
 
 # Optimizing AMD Opteron Memory Bandwidth, Part 4: single-thread, read-only
 
-Following up on [Part 1](./2010-11-03_optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md) and
-[Part 2](./2010-11-08_optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md), and [Part
-3](./2010-11-09_optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only.md), it is time to into the ugly
+Following up on [Part 1]({{ site.baseurl }} {% link _posts/2010-11-03-optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md %}) and
+[Part 2]({{ site.baseurl }} {% link _posts/2010-11-08-optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md %}), and [Part
+3]({{ site.baseurl }} {% link _posts/2010-11-09-optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only.md %}), it is time to into the ugly
 stuff -- trying to control DRAM bank and rank access patterns and working to improve the effectiveness of the memory
 controller prefetcher.
 

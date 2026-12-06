@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Algorithms"
   - "Computer Hardware"
-tags:
   - "arithmetic"
   - "high performance computing"
 original_url: "https://sites.utexas.edu/jdm4372/2012/02/15/is-ordered-summation-a-hard-problem-to-speed-up/"

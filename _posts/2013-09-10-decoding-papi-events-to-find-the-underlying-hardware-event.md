@@ -5,6 +5,8 @@ author: "jdm4372"
 status: private
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Linux"
   - "Performance Counters"
 original_url: "https://sites.utexas.edu/jdm4372/2013/09/10/decoding-papi-events-to-find-the-underlying-hardware-event/"

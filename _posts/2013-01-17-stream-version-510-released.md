@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Performance"
+  - "UT_blog"
 tags:
   - "STREAM benchmark"
+  - "Performance"
 original_url: "https://sites.utexas.edu/jdm4372/2013/01/17/stream-version-5-10-released/"
 ---
 

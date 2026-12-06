@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Performance"
-tags:
   - "memory bandwidth"
   - "memory latency"
   - "STREAM benchmark"

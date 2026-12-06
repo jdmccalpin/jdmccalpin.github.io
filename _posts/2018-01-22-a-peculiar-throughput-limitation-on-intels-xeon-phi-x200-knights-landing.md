@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Hardware"
   - "Performance"
   - "Performance Counters"
-tags:
   - "arithmetic"
   - "high performance computing"
   - "microprocessors"

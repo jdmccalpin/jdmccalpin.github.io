@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Hardware"
   - "Reference"
-tags:
   - "high performance computing"
   - "memory bandwidth"
   - "STREAM benchmark"
@@ -16,7 +17,7 @@ original_url: "https://sites.utexas.edu/jdm4372/2010/10/07/opteronphenomii-strea
 
 # Opteron/PhenomII STREAM Bandwidth vs CPU and DRAM Frequency
 
-In a recent post ([link](./2010-10-07_opteron-memory-latency-vs-cpu-and-dram-frequency.md))
+In a recent post [(link)]({{ site.baseurl }} {% link _posts/2010-10-07-opteron-memory-latency-vs-cpu-and-dram-frequency.md %})
 I showed that local memory latency is weakly dependent on processor and DRAM frequency in a single-socket Phenom II
 system.   Here are some preliminary results on memory **bandwidth** as a function of CPU frequency and DRAM frequency in
 the same system.

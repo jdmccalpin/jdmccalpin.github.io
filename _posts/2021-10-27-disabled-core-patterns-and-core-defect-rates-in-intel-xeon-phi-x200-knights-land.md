@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Computer Hardware"
-tags:
   - "Knights Landing"
 original_url: "https://sites.utexas.edu/jdm4372/2021/10/27/disable-core-patterns-and-core-defect-rates-in-intel-xeon-phi-x200-knights-landing-processors/"
 ---

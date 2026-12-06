@@ -5,11 +5,12 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Cache Coherence Implementations"
   - "Computer Architecture"
   - "Computer Hardware"
   - "Performance"
-tags:
   - "memory bandwidth"
   - "memory latency"
   - "Xeon Phi"

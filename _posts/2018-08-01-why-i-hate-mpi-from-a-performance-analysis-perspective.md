@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Computer Hardware"
   - "Performance"
-tags:
   - "high performance computing"
 original_url: "https://sites.utexas.edu/jdm4372/2018/08/01/why-i-hate-mpi-from-a-performance-analysis-perspective/"
 ---

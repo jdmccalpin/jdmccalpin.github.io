@@ -5,10 +5,11 @@ author: "jdm4372"
 status: private
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Accelerated Computing"
   - "Computer Hardware"
   - "Performance"
-tags:
   - "cache"
   - "coprocessor"
   - "memory latency"

@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Cache Coherence Implementations"
   - "Cache Coherence Protocols"
   - "Computer Architecture"
-tags:
   - "communication"
   - "synchronization"
 original_url: "https://sites.utexas.edu/jdm4372/2016/11/22/some-notes-on-producerconsumer-communication-in-cached-processors/"

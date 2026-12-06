@@ -5,6 +5,8 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Computer Hardware"
   - "Computer Interconnects"
@@ -109,7 +111,7 @@ A couple of notes:
 - The local latency of 80 ns is dominated by a serialized check of the three levels of the cache (with the 3rd level
 hashed/interleaved around the chip in Intel processors), along with the need to traverse many asynchronous boundaries.
 (An old discussion on this blog [Memory Latency Components
-2011-03-10](./2011-03-10-memory-latency-components.md) is a good start, but newer systems
+2011-03-10]({{ site.baseurl }} {% link _posts/2011-03-10-memory-latency-components.md %}) is a good start, but newer systems
 have a 3rd level of cache and on on-chip 2D mesh interconnect adding to the latency components.) The effective local
 latency could be reduced significantly by using a “scratchpad” memory architecture and a more general block-oriented
 interface (to more effectively use the open page features of the DRAM), but it would very challenging to get below about

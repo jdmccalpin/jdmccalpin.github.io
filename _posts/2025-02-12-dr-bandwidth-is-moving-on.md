@@ -5,7 +5,7 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Uncategorized"
+  - "UT_blog"
 original_url: "https://sites.utexas.edu/jdm4372/2025/02/12/dr-bandwidth-is-moving-on/"
 ---
 

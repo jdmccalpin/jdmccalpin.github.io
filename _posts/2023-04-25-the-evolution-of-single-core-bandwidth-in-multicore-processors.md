@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Computer Hardware"
   - "Performance"
-tags:
   - "memory bandwidth"
   - "memory latency"
   - "STREAM benchmark"
@@ -63,9 +64,15 @@ These observations naturally give rise to a variety of questions.  Some I will 
  	
 1. Why use a "read-only" memory access pattern?  Why not something like STREAM?
 
-  - I have a lot of historical data using my ReadOnly benchmark (as described in some of the earliest entries in this blog [Part1](2010-11-03_optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md) [Part2](2010-11-08_optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md) [Part3](2010-11-09_optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only.md) [Part4](2010-11-09_optimizing-amd-opteron-memory-bandwidth-part-4-single-thread-read-only.md) [Part5](2010-11-11_optimizing-amd-opteron-memory-bandwidth-part-5-single-thread-read-only.md))
+  - I have a lot of historical data using my ReadOnly benchmark (as described in some of the earliest entries in this blog
+ [Part1]({{ site.baseurl }}{% link _posts/2010-11-03-optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md %})
+ [Part2]({{ site.baseurl }}{% link _posts/2010-11-08-optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md %})
+ [Part3]({{ site.baseurl }}{% link _posts/2010-11-09-optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only.md %})
+ [Part4]({{ site.baseurl }}{% link _posts/2010-11-09-optimizing-amd-opteron-memory-bandwidth-part-4-single-thread-read-only.md %})
+ [Part5]({{ site.baseurl }}{% link _posts/2010-11-11-optimizing-amd-opteron-memory-bandwidth-part-5-single-thread-read-only.md %})
+
   - A read-only access pattern removes the need to understand and explain the many complexities associated with the "streaming stores"
-typically used in the STREAM benchmark (e.g., [Notes on streaming stores](./2018-01-01_notes-on-non-temporal-aka-streaming-stores.md))
+typically used in the STREAM benchmark (e.g., [Notes on streaming stores]({{ site.baseurl }} {% link _posts/2018-01-01-notes-on-non-temporal-aka-streaming-stores.md %}))
   - For the single-core case the bandwidth reported by the STREAM benchmark kernels is very close to the same as the bandwidth
 for the all-read tests reported here. (Details in the next blog entry.)
 

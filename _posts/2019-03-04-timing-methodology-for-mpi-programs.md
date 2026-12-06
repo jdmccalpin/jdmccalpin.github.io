@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Performance"
   - "Reference"
-tags:
   - "STREAM benchmark"
 original_url: "https://sites.utexas.edu/jdm4372/2019/03/04/timing-methodology-for-mpi-programs/"
 ---

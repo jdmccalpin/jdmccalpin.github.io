@@ -5,16 +5,17 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "memory bandwidth"
 original_url: "https://sites.utexas.edu/jdm4372/2010/11/09/optimizing-amd-opteron-memory-bandwidth-part-3-single-thread-read-only/"
 ---
 
 # Optimizing AMD Opteron Memory Bandwidth, Part 3: single-thread, read-only
 
-Following up on [Part 1](./2010-11-03_optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md) and
-[Part 2](./2010-11-08_optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md), it is time to look at
+Following up on [Part 1]({{ site.baseurl }} {% link _posts/2010-11-03-optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md %}) and
+[Part 2]({{ site.baseurl }} {% link _posts/2010-11-08-optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only.md %}), it is time to look at
 adding explicit prefetching to try to increase read bandwidth.
 
 ## About Prefetching

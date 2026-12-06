@@ -5,6 +5,8 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Computer Hardware"
   - "Performance Counters"

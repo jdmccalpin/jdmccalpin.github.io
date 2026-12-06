@@ -5,11 +5,12 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
-  - "Reference"
+  - "UT_blog"
 tags:
   - "microprocessors"
   - "Opteron"
+  - "Computer Hardware"
+  - "Reference"
 original_url: "https://sites.utexas.edu/jdm4372/2011/04/02/amd-opteron-processor-models-families-and-revisions/"
 ---
 

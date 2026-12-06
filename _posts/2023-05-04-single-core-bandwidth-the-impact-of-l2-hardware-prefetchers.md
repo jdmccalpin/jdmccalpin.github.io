@@ -5,7 +5,7 @@ author: "jdm4372"
 status: private
 layout: post
 categories:
-  - "Uncategorized"
+  - "UT_blog"
 original_url: "https://sites.utexas.edu/jdm4372/2023/05/04/single-core-bandwidth-the-impact-of-l2-hardware-prefetchers/"
 ---
 

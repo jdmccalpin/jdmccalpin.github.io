@@ -5,15 +5,16 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "memory bandwidth"
 original_url: "https://sites.utexas.edu/jdm4372/2010/11/08/optimizing-amd-opteron-memory-bandwidth-part-2-single-thread-read-only/"
 ---
 
 # Optimizing AMD Opteron Memory Bandwidth, Part 2: single-thread, read-only
 
-In a [previous post](./2010-11-03_optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md), I started
+In a [previous post]({{ site.baseurl }} {% link _posts/2010-11-03-optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only.md %}), I started
 discussing the issues related to memory bandwidth for a read-only kernel on a sample AMD Opteron system.  The naive
 implementation gave a performance of 3.393 GB/s when compiled at "-O1" (hereafter "Version 001") and 4.145 GB/s when
 compiled at "-O2" (hereafter "Version 002").  Today I will see how far this single-thread performance can be enhanced.

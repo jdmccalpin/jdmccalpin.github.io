@@ -5,7 +5,7 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Reference"
+  - "UT_blog"
 tags:
   - "high performance computing"
   - "memory bandwidth"

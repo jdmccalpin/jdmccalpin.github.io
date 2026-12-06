@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Architecture"
   - "Computer Hardware"
   - "Performance"
-tags:
   - "memory bandwidth"
   - "memory latency"
 original_url: "https://sites.utexas.edu/jdm4372/2025/02/17/single-core-memory-bandwidth-latency-bandwidth-and-concurrency/"
@@ -26,7 +27,7 @@ Sustainable memory bandwidth using multi-threaded code has closely followed the 
 
 ## What about single-core performance?
 
-In my [previous post](./2023-04-25_the-evolution-of-single-core-bandwidth-in-multicore-processors.md), I reviewed historical data on single-core/single-thread memory bandwidth in multicore processors from Intel and AMD from 2010 to the present.  The increase in single-core memory bandwidth has been rather slow overall, with Intel processors only showing about a 2x increase over the 13 years from 2010 to 2023.
+In my [previous post]({{ site.baseurl }} {% link _posts/2023-04-25-the-evolution-of-single-core-bandwidth-in-multicore-processors.md %}), I reviewed historical data on single-core/single-thread memory bandwidth in multicore processors from Intel and AMD from 2010 to the present.  The increase in single-core memory bandwidth has been rather slow overall, with Intel processors only showing about a 2x increase over the 13 years from 2010 to 2023.
 
 Today I want to talk about what limits single-core bandwidth, and why the improvements in DRAM transfer rate and number of channels makes no difference for this case.  This requires a completely different approach to modeling the memory system -- one based on [Little's Law](https://en.wikipedia.org/wiki/Little%27s_law) from queueing theory.
 

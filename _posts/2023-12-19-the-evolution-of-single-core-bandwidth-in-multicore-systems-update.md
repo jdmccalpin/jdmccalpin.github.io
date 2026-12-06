@@ -5,6 +5,8 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Performance"
 original_url: "https://sites.utexas.edu/jdm4372/2023/12/19/the-evolution-of-single-core-bandwidth-in-multicore-systems-update/"
 ---
@@ -12,7 +14,7 @@ original_url: "https://sites.utexas.edu/jdm4372/2023/12/19/the-evolution-of-sing
 # The evolution of single-core bandwidth in multicore systems -- update
 
 In April 2023 I posted some results and comments [The evolution of single-core bandwidth in multicore
-processors](./2023-04-25-the-evolution-of-single-core-bandwidth-in-multicore-processors.md) illustrating the (slow) growth in single-core memory bandwidth over time in Intel and AMD multicore processors.
+processors]({{ site.baseurl }} {% link _posts/2023-04-25-the-evolution-of-single-core-bandwidth-in-multicore-processors.md %}) illustrating the (slow) growth in single-core memory bandwidth over time in Intel and AMD multicore processors.
 
 Here is an update to the summary chart, adding the AMD EPYC 4 ("Genoa") processors.  Genoa delivers about 40% higher
 single-core read bandwidth than the EPYC 3 "Milan" processors, giving AMD about a 2x advantage over the Intel "Sapphire

@@ -5,8 +5,9 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "memory latency"
   - "Opteron"
 original_url: "https://sites.utexas.edu/jdm4372/2012/07/26/amd-opteron-remote-memory-latency-table/"

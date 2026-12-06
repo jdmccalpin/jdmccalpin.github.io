@@ -4,11 +4,12 @@ date: 2010-10-01
 author: "jdm4372"
 status: publish
 layout: post
-categories:
-  - "Computer Hardware"
+categories: 
+  - "UT_blog"
 tags:
   - "high performance computing"
   - "memory latency"
+  - "Computer Hardware"
 original_url: "https://sites.utexas.edu/jdm4372/2010/10/01/amd-opteron-memory-latency-chart/"
 ---
 

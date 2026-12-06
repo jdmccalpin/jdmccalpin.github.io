@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Cache Coherence Implementations"
   - "Cache Coherence Protocols"
   - "Computer Architecture"
-tags:
   - "cache"
   - "communication"
 original_url: "https://sites.utexas.edu/jdm4372/2019/02/18/intels-future-cldemote-instruction/"
@@ -73,7 +74,7 @@ Even though I have contributed to several patents on cache control instructions,
 
 - The gap between processor and memory performance continues to increase, making performance more and more sensitive to the effective use of caches.
 
-  - This is documented in my invited talk at SC16: [link to blog](./2016-11-22_sc16-invited-talk-memory-bandwidth-and-system-balance-in-hpc-systems.md)
+  - This is documented in my invited talk at SC16: [link to blog]({{ site.baseurl }} {% link _posts/2016-11-22-sc16-invited-talk-memory-bandwidth-and-system-balance-in-hpc-systems.md %})
 
 - Cache hierarchies are continuing to increase in complexity, making it more difficult to understand what to do for optimal performance -- even if precise control were available.
 
@@ -87,7 +88,7 @@ Even though I have contributed to several patents on cache control instructions,
 
   - Implementations must become increasingly effective at power management without degrading cache performance.
 
-  - Increasingly complex designs are more prone to "surprises", e.g., [link to blog](./2019-01-07_sc18-paper-hpl-and-dgemm-performance-variability-on-intel-xeon-platinum-8160-processors.md)
+  - Increasingly complex designs are more prone to "surprises", e.g., [link to blog]({{ site.baseurl }} {% link _posts/2019-01-07-sc18-paper-hpl-and-dgemm-performance-variability-on-intel-xeon-platinum-8160-pro.md %})
 
 - Technology trends show that the power associated with data motion (including cache coherence traffic) has come to far exceed the power required by computations, and that the ratio will continue to increase.
 

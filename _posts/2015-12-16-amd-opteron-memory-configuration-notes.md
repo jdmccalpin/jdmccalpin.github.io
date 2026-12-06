@@ -5,8 +5,9 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
+  - "Computer Hardware"
   - "configuration"
   - "Opteron"
 original_url: "https://sites.utexas.edu/jdm4372/2015/12/16/amd-opteron-memory-configuration-notes/"

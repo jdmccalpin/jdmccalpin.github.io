@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Accelerated Computing"
   - "Computer Hardware"
   - "Linux"
-tags:
   - "accelerated computing"
   - "coprocessor"
   - "MMIO"
@@ -18,7 +19,7 @@ original_url: "https://sites.utexas.edu/jdm4372/2013/05/30/coherence-with-cached
 
 # Coherence with Cached Memory-Mapped IO
 
-In response to my [previous blog entry](./2013-05-29_notes-on-cached-access-to-memory-mapped-io-regions.md), a question
+In response to my [previous blog entry]({{ site.baseurl }} {% link _posts/2013-05-29-notes-on-cached-access-to-memory-mapped-io-regions.md %}), a question
 was asked about how to manage coherence for cached memory-mapped IO regions.   Here are some more details...
 
 ## Maintaining Coherence with Cached Memory-Mapped IO

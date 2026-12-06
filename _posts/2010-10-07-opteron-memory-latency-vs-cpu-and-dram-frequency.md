@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Hardware"
   - "Reference"
-tags:
   - "high performance computing"
   - "memory latency"
 original_url: "https://sites.utexas.edu/jdm4372/2010/10/07/opteron-memory-latency-vs-cpu-and-dram-frequency/"
@@ -15,7 +16,7 @@ original_url: "https://sites.utexas.edu/jdm4372/2010/10/07/opteron-memory-latenc
 
 # Opteron Memory Latency vs CPU and DRAM Frequency
 
-In an earlier post ([link](./2010-10-01_amd-opteron-memory-latency-chart.md)), I made the
+In an earlier post [(link)]({{ site.baseurl }} {% link _posts/2010-10-01-amd-opteron-local-memory-latency-chart.md %}), I made the
 off-hand comment that local memory latency was only weakly dependent on CPU and DRAM frequency in Opteron systems.
 Being of the scientific mindset, I went back and gathered a clean set of data to show the extent to which this assertion
 is correct.

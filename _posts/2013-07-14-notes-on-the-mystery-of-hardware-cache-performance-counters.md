@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Computer Hardware"
   - "Performance"
   - "Performance Counters"
-tags:
   - "cache"
   - "microprocessors"
 original_url: "https://sites.utexas.edu/jdm4372/2013/07/14/notes-on-the-mystery-of-hardware-cache-performance-counters/"

@@ -5,10 +5,11 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
+  - "UT_blog"
+tags:
   - "Cache Coherence Implementations"
   - "Cache Coherence Protocols"
   - "Computer Architecture"
-tags:
   - "cache"
   - "microprocessors"
   - "Multicore processors"

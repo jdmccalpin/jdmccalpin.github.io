@@ -5,8 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Performance"
+  - "UT_blog"
 tags:
+  - "Performance"
+  - "Reference"
   - "STREAM benchmark"
 original_url: "https://sites.utexas.edu/jdm4372/2013/01/05/counting-binary-vs-decimal-powers-in-the-stream-benchmark/"
 ---

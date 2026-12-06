@@ -5,9 +5,10 @@ author: "jdm4372"
 status: publish
 layout: post
 categories:
-  - "Computer Hardware"
+  - "UT_blog"
 tags:
   - "memory bandwidth"
+  - "Computer Hardware"
 original_url: "https://sites.utexas.edu/jdm4372/2010/11/03/optimizing-amd-opteron-memory-bandwidth-part-1-single-thread-read-only/"
 ---
 

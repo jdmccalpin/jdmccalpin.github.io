@@ -5,7 +5,7 @@ author: "jdm4372"
 status: private
 layout: post
 categories:
-  - "Uncategorized"
+  - "UT_blog"
 original_url: "https://sites.utexas.edu/jdm4372/2023/04/11/layout-and-numbering-of-cores-and-l3s-in-the-intel-sapphire-rapids-processors/"
 ---
 
