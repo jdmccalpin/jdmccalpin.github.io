@@ -6,6 +6,8 @@ status: publish
 layout: post
 categories:
   - "UT_blog"
+tags:
+  - "administrivia"
 original_url: "https://sites.utexas.edu/jdm4372/2025/02/12/dr-bandwidth-is-moving-on/"
 ---
 

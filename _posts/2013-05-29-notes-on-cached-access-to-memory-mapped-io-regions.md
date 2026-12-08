@@ -7,10 +7,9 @@ layout: post
 categories:
   - "UT_blog"
 tags:
-  - "Accelerated Computing"
+  - "accelerated computing"
   - "Computer Hardware"
   - "Linux"
-  - "accelerated computing"
   - "cache"
   - "coprocessor"
   - "MMIO"

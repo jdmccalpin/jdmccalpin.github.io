@@ -7,7 +7,6 @@ layout: post
 categories:
   - "UT_blog"
 tags:
-  - "Accelerated Computing"
   - "Computer Hardware"
   - "Linux"
   - "accelerated computing"
